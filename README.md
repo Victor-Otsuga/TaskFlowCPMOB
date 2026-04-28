@@ -104,6 +104,13 @@ src/
 npm install -g expo-cli
 ```
 
+## Demonstração 
+
+
+https://github.com/user-attachments/assets/cfc255d8-57d1-4c3c-8643-c5b4805e3fd5
+
+
+
 ---
 
 ## Como rodar
